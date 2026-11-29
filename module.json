@@ -3,6 +3,16 @@
   "title": "SWADE Wound Tokens",
   "description": "<p>Automatically swaps the token image of player characters to match their current number of Wounds (healthy, 1, 2 or 3 Wounds). Requires the Savage Worlds Adventure Edition system.</p>",
   "version": "1.0.0",
+  "authors": [
+    {
+      "name": "HyperLight-Drifter",
+      "url": "https://github.com/HyperLight-Drifter"
+    }
+  ],
+  "url": "https://github.com/HyperLight-Drifter/swade-wound-tokens",
+  "manifest": "https://github.com/HyperLight-Drifter/swade-wound-tokens/releases/latest/download/module.json",
+  "download": "https://github.com/HyperLight-Drifter/swade-wound-tokens/releases/latest/download/swade-wound-tokens.zip",
+  "bugs": "https://github.com/HyperLight-Drifter/swade-wound-tokens/issues",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
