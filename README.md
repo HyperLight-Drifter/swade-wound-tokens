@@ -5,7 +5,7 @@ Swaps the token image of **Player Character** actors (not NPCs) to match their c
 ## Setup
 
 1. Put the token images in one folder inside your Foundry data (e.g. `tokens/party`).
-2. Name them after the actor, with one of these four endings. Any image extension works (webp, png, jpg, svg, ...):
+2. Name them after the token name in the token settings, with one of these four endings. Any image extension works (webp, png, jpg, svg, ...):
 
    | Wounds | File name              |
    |--------|------------------------|
