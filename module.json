@@ -1,0 +1,31 @@
+{
+  "id": "swade-wound-tokens",
+  "title": "SWADE Wound Tokens",
+  "description": "<p>Automatically swaps the token image of player characters to match their current number of Wounds (healthy, 1, 2 or 3 Wounds). Requires the Savage Worlds Adventure Edition system.</p>",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "swade",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

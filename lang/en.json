@@ -1,0 +1,14 @@
+{
+  "SWADEWT": {
+    "Folder": {
+      "Name": "Token image folder",
+      "Hint": "Folder that contains the wound variants of your player characters' tokens. Files must be named after the actor: <name>_healthy, <name>_first_wound, <name>_second_wound and <name>_third_wound (any image extension)."
+    },
+    "Subfolders": {
+      "Name": "Search subfolders",
+      "Hint": "Also look for token images inside subfolders of the folder above."
+    },
+    "FolderNotSet": "SWADE Wound Tokens: no token image folder is set. Choose one in the module settings.",
+    "Missing": "SWADE Wound Tokens: no image found for {name}. Expected a file named \"{file}\" (with an image extension) in the token image folder."
+  }
+}
